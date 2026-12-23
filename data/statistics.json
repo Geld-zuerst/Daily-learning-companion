@@ -1,5 +1,5 @@
 {
-  "total_completed": 1,
+  "total_completed": 2,
   "by_category": {
     "Programming": 0,
     "Science": 0,
@@ -7,7 +7,7 @@
     "History": 1,
     "Technology": 0,
     "Business": 0,
-    "Health & Fitness": 0,
+    "Health & Fitness": 1,
     "Arts & Culture": 0,
     "Philosophy": 0,
     "Psychology": 0,
@@ -20,6 +20,6 @@
   "by_difficulty": {
     "Beginner": 0,
     "Intermediate": 1,
-    "Advanced": 0
+    "Advanced": 1
   }
 }
